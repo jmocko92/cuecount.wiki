@@ -34,9 +34,9 @@ port: 33060
 
     [http://cuecount.vcap.me:8080](http://cuecount.vcap.me:8080/)
 
-    **NOTE:** You will start with 0 users and 0 decision_posts. You will need to [sign up](http://cuecount.vcap.me:8080/signup) and then manually change your 'N' to a 'Y' directly for your user in the `userStatus` column of the `users` table in your **local** database.
+    **NOTE #1:** You will start with 0 users and 0 decision_posts. You will need to [sign up](http://cuecount.vcap.me:8080/signup) and then manually change your 'N' to a 'Y' directly for your user in the `userStatus` column of the `users` table in your **local** database.
 
-
+    **NOTE #2:** You will see an error message "SMTP Error: Could not authenticate." This is normal because this local VM is not configured to send email. Your user is still created - you just won't receive the verification email.
 
 1. **File Editing Magic**
 
